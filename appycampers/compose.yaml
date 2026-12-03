@@ -1,0 +1,8 @@
+services:
+  appycampers:
+    build: .
+    container_name: appycampers-demo
+    ports:
+      - "5000:80"
+    env_file:
+      - .env
